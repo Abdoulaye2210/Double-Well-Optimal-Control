@@ -29,11 +29,11 @@ The problem is solved twice, by two methods that share no code.
 
 ## Results
 
-![Value function, optimal path and optimal control](figure.png)
+<p align="center"><img src="figure.png" width="720" alt="Level curves of the value function with the optimal path, the optimal control by two methods, and their difference"></p>
 
-Left: the value function, with the optimal path from $-1$ and four paths without control. Right: the optimal control by the two methods.
+(a) Level curves of the value function, with the optimal path from $-1$ and paths without control. (b) The optimal control by the two methods. (c) The difference between the two methods, multiplied by $10^3$.
 
-<p align="center"><img src="surface.png" width="560" alt="The value function as a surface, with the optimal path"></p>
+<p align="center"><img src="surface.png" width="640" alt="The value function as a surface, with the optimal path"></p>
 
 The same value function as a surface. The optimal path goes down from the start, in the well at $-1$, to the position reached at time 1.
 
@@ -55,6 +55,7 @@ The upwind scheme converges to the same value, with the expected order 1:
 |:---|:---|
 | `double_well_control.py` | the two methods and their comparison |
 | `figure.py` | draws `figure.png` and `surface.png` |
+| `plotstyle.py` | the look of the figures |
 | `control_problem.ipynb` | first version of the computation, 2022 |
 
 ## How to run
