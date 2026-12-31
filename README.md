@@ -33,6 +33,10 @@ The problem is solved twice, by two methods that share no code.
 
 Left: the value function, with the optimal path from $-1$ and four paths without control. Right: the optimal control by the two methods.
 
+<p align="center"><img src="surface.png" width="560" alt="The value function as a surface, with the optimal path"></p>
+
+The same value function as a surface. The optimal path goes down from the start, in the well at $-1$, to the position reached at time 1.
+
 Pontryagin's principle gives one extremal, with cost 1.5469598711. The control starts at 1.4219 and the particle reaches 0.4455 at time 1. It passes the barrier at 0 and stops before 1, because the last part of the way would cost more than it saves.
 
 The upwind scheme converges to the same value, with the expected order 1:
@@ -50,7 +54,7 @@ The upwind scheme converges to the same value, with the expected order 1:
 | File | Contents |
 |:---|:---|
 | `double_well_control.py` | the two methods and their comparison |
-| `figure.py` | draws `figure.png` |
+| `figure.py` | draws `figure.png` and `surface.png` |
 | `control_problem.ipynb` | first version of the computation, 2022 |
 
 ## How to run
