@@ -25,7 +25,7 @@ and the optimal control is $Z=-\partial_\Phi V$.
 The problem is solved twice, by two methods that share no code.
 
 1. **Dynamic programming.** The equation for $V$ is solved backward in time with an upwind scheme: the difference in $\Phi$ is taken on the side from which the particle comes. The path then follows $Z=-\partial_\Phi V$.
-2. **Pontryagin's principle.** The pair $(\Phi,p)$ solves $\Phi'=\Phi-\Phi^3-p$ and $p'=-(1-3\Phi^2)\,p$ with $p(1)=2(\Phi(1)-1)$. The program searches for all the values $p(0)$ that satisfy the final condition and keeps the one of least cost.
+2. **Pontryagin's principle.** The pair $(\Phi,p)$ solves $\Phi'=\Phi-\Phi^3-p$ and $p'=-(1-3\Phi^2)p$ with $p(1)=2(\Phi(1)-1)$. The program searches for all the values $p(0)$ that satisfy the final condition and keeps the one of least cost.
 
 ## Results
 
