@@ -72,6 +72,10 @@ The first program takes about 15 seconds and prints the table above.
 
 [HJB-Upwind-Scheme](https://github.com/Abdoulaye2210/HJB-Upwind-Scheme): the same scheme for a general drift and with noise, tested against an exact solution.
 
+## License
+
+© 2026 Abdoulaye Thiam. The programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
+
 ## Author
 
 Abdoulaye Thiam, Department of Mathematics, Allen University, Columbia, South Carolina, USA. [ORCID 0009-0009-0731-0718](https://orcid.org/0009-0009-0731-0718)
